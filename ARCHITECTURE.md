@@ -1,0 +1,4 @@
+- Single html page app
+- load library via cdn
+- dependencies: vue.js, tailwindcss, gsap, d3js
+- load data from: data/ directory
